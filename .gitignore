@@ -1,0 +1,13 @@
+# IntelliJ IDEA (configuracao local da IDE)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Banco H2 local
+data/
+*.mv.db
+*.trace.db
+
+# Variaveis de ambiente
+.env
